@@ -1,0 +1,203 @@
+{
+  "segments": [
+    {
+      "id": "S1",
+      "item": "D-1",
+      "kind": "statement",
+      "from": 30,
+      "to": 45,
+      "public": "yes"
+    },
+    {
+      "id": "S2",
+      "item": "D-1",
+      "kind": "review",
+      "from": 45,
+      "to": 75,
+      "public": "no"
+    },
+    {
+      "id": "S3",
+      "item": "D-1",
+      "kind": "decision",
+      "from": 75,
+      "to": 90,
+      "public": "yes"
+    },
+    {
+      "id": "S4",
+      "item": "D-2",
+      "kind": "review",
+      "from": 90,
+      "to": 115,
+      "public": "no"
+    }
+  ],
+  "scoped_participants": [
+    {
+      "id": "A1",
+      "person": "rep-1",
+      "segment": "S2",
+      "language": "es",
+      "role": "delegate"
+    },
+    {
+      "id": "A2",
+      "person": "int-a",
+      "segment": "S2",
+      "language": "fr",
+      "role": "interpreter"
+    },
+    {
+      "id": "A3",
+      "person": "int-b",
+      "segment": "S3",
+      "language": "es",
+      "role": "interpreter"
+    },
+    {
+      "id": "A4",
+      "person": "int-c",
+      "segment": "S3",
+      "language": "fr",
+      "role": "interpreter"
+    },
+    {
+      "id": "A5",
+      "person": "rep-2",
+      "segment": "S4",
+      "language": "fr",
+      "role": "delegate"
+    }
+  ],
+  "sources": [
+    {
+      "id": "F1",
+      "segment": "S2",
+      "language": "fr",
+      "type": "interp",
+      "relay": null,
+      "speaker": "int-a"
+    },
+    {
+      "id": "F2",
+      "segment": "S2",
+      "language": "es",
+      "type": "interp",
+      "relay": "F1",
+      "speaker": "desk-9"
+    },
+    {
+      "id": "F3",
+      "segment": "S3",
+      "language": "es",
+      "type": "interp",
+      "relay": "F1",
+      "speaker": "int-b"
+    },
+    {
+      "id": "F4",
+      "segment": "S3",
+      "language": "fr",
+      "type": "interp",
+      "relay": null,
+      "speaker": "int-c"
+    },
+    {
+      "id": "F5",
+      "segment": "S3",
+      "language": "zh",
+      "type": "original",
+      "relay": null,
+      "speaker": "floor"
+    }
+  ],
+  "program_receipts": [
+    {
+      "id": "E1",
+      "source": "F2",
+      "terminal": "closed-room",
+      "kind": "online",
+      "actual": 63,
+      "received": 66
+    },
+    {
+      "id": "E2",
+      "source": "F3",
+      "terminal": "public-stream",
+      "kind": "online",
+      "actual": 76,
+      "received": 78
+    },
+    {
+      "id": "E3",
+      "source": "F4",
+      "terminal": "public-stream",
+      "kind": "online",
+      "actual": 81,
+      "received": 82
+    },
+    {
+      "id": "E4",
+      "source": "F1",
+      "terminal": "closed-room",
+      "kind": "offline",
+      "actual": 74,
+      "received": 90
+    },
+    {
+      "id": "E5",
+      "source": "F2",
+      "terminal": "closed-room",
+      "kind": "replayRequested",
+      "actual": 74,
+      "received": 91
+    }
+  ],
+  "archive_signoff": [
+    {
+      "id": "R1",
+      "segment": "S1",
+      "editor": "rec-1",
+      "mode": "publicReplay",
+      "at": 46
+    },
+    {
+      "id": "R2",
+      "segment": "S2",
+      "editor": "rec-1",
+      "mode": "noReplay",
+      "at": 80
+    },
+    {
+      "id": "R3",
+      "segment": "S3",
+      "editor": "rec-2",
+      "mode": "publicReplay",
+      "at": 96
+    }
+  ],
+  "source_operations": [
+    {
+      "id": "A1",
+      "source": "F2",
+      "person": "desk-9",
+      "kind": "end",
+      "at": 75
+    },
+    {
+      "id": "A2",
+      "source": "F3",
+      "person": "int-b",
+      "kind": "accept",
+      "at": 75
+    },
+    {
+      "id": "A3",
+      "source": "F4",
+      "person": "int-c",
+      "kind": "confirmUpstream",
+      "at": 82
+    }
+  ]
+}

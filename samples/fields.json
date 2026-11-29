@@ -1,0 +1,47 @@
+{
+  "segments": {
+    "id": "text",
+    "item": "text",
+    "kind": "text",
+    "from": "int",
+    "to": "int",
+    "public": "text"
+  },
+  "scoped_participants": {
+    "id": "text",
+    "person": "text",
+    "segment": "@segments",
+    "language": "text",
+    "role": "text"
+  },
+  "sources": {
+    "id": "text",
+    "segment": "@segments",
+    "language": "text",
+    "type": "text",
+    "relay": "text",
+    "speaker": "text"
+  },
+  "program_receipts": {
+    "id": "text",
+    "source": "@sources",
+    "terminal": "text",
+    "kind": "text",
+    "actual": "int",
+    "received": "int"
+  },
+  "archive_signoff": {
+    "id": "text",
+    "segment": "@segments",
+    "editor": "text",
+    "mode": "text",
+    "at": "int"
+  },
+  "source_operations": {
+    "id": "text",
+    "source": "@sources",
+    "person": "text",
+    "kind": "text",
+    "at": "int"
+  }
+}
