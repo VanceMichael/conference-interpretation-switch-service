@@ -28,7 +28,8 @@
     "terminal": "text",
     "kind": "text",
     "actual": "int",
-    "received": "int"
+    "received": "int",
+    "seq": "int"
   },
   "archive_signoff": {
     "id": "text",
@@ -42,6 +43,27 @@
     "source": "@sources",
     "person": "text",
     "kind": "text",
-    "at": "int"
+    "at": "int",
+    "relay": "@sources",
+    "received": "int"
+  },
+  "session_signals": {
+    "id": "text",
+    "segment": "@segments",
+    "kind": "text",
+    "actual": "int",
+    "received": "int"
+  },
+  "original_policy": {
+    "id": "text",
+    "segment": "@segments",
+    "audience": "text",
+    "mode": "text"
+  },
+  "terminals": {
+    "id": "text",
+    "name": "text",
+    "user": "text",
+    "kind": "text"
   }
 }

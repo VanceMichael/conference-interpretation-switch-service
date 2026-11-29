@@ -68,6 +68,13 @@
       "segment": "S4",
       "language": "fr",
       "role": "delegate"
+    },
+    {
+      "id": "A6",
+      "person": "desk-9",
+      "segment": "S2",
+      "language": "es",
+      "role": "interpreter"
     }
   ],
   "sources": [
@@ -119,7 +126,8 @@
       "terminal": "closed-room",
       "kind": "online",
       "actual": 63,
-      "received": 66
+      "received": 66,
+      "seq": 11
     },
     {
       "id": "E2",
@@ -127,7 +135,8 @@
       "terminal": "public-stream",
       "kind": "online",
       "actual": 76,
-      "received": 78
+      "received": 78,
+      "seq": 91
     },
     {
       "id": "E3",
@@ -135,7 +144,8 @@
       "terminal": "public-stream",
       "kind": "online",
       "actual": 81,
-      "received": 82
+      "received": 82,
+      "seq": 92
     },
     {
       "id": "E4",
@@ -143,7 +153,8 @@
       "terminal": "closed-room",
       "kind": "offline",
       "actual": 74,
-      "received": 90
+      "received": 90,
+      "seq": 12
     },
     {
       "id": "E5",
@@ -151,7 +162,17 @@
       "terminal": "closed-room",
       "kind": "replayRequested",
       "actual": 74,
-      "received": 91
+      "received": 91,
+      "seq": 13
+    },
+    {
+      "id": "E6",
+      "source": "F3",
+      "terminal": "public-stream",
+      "kind": "online",
+      "actual": 88,
+      "received": 89,
+      "seq": 93
     }
   ],
   "archive_signoff": [
@@ -183,21 +204,116 @@
       "source": "F2",
       "person": "desk-9",
       "kind": "end",
-      "at": 75
+      "at": 75,
+      "relay": null,
+      "received": 78
     },
     {
       "id": "A2",
       "source": "F3",
       "person": "int-b",
       "kind": "accept",
-      "at": 75
+      "at": 75,
+      "relay": "F1",
+      "received": 77
     },
     {
       "id": "A3",
       "source": "F4",
       "person": "int-c",
       "kind": "confirmUpstream",
-      "at": 82
+      "at": 82,
+      "relay": null,
+      "received": 82
+    },
+    {
+      "id": "A4",
+      "source": "F3",
+      "person": "int-b",
+      "kind": "accept",
+      "at": 84,
+      "relay": "F4",
+      "received": 85
+    },
+    {
+      "id": "A5",
+      "source": "F4",
+      "person": "int-c",
+      "kind": "confirmUpstream",
+      "at": 84,
+      "relay": null,
+      "received": 88
+    }
+  ],
+  "session_signals": [
+    {
+      "id": "J1",
+      "segment": "S2",
+      "kind": "open",
+      "actual": 45,
+      "received": 45
+    },
+    {
+      "id": "J2",
+      "segment": "S3",
+      "kind": "open",
+      "actual": 78,
+      "received": 79
+    },
+    {
+      "id": "J3",
+      "segment": "S2",
+      "kind": "close",
+      "actual": 78,
+      "received": 81
+    },
+    {
+      "id": "J4",
+      "segment": "S3",
+      "kind": "close",
+      "actual": 90,
+      "received": 92
+    },
+    {
+      "id": "J5",
+      "segment": "S4",
+      "kind": "open",
+      "actual": 90,
+      "received": 93
+    }
+  ],
+  "original_policy": [
+    {
+      "id": "P1",
+      "segment": "S3",
+      "audience": "public",
+      "mode": "allow"
+    },
+    {
+      "id": "P2",
+      "segment": "S2",
+      "audience": "public",
+      "mode": "deny"
+    }
+  ],
+  "terminals": [
+    {
+      "id": "TE1",
+      "name": "public-stream",
+      "user": null,
+      "kind": "publicTerminal"
+    },
+    {
+      "id": "TE2",
+      "name": "closed-room",
+      "user": "rep-1",
+      "kind": "staff"
+    },
+    {
+      "id": "TE3",
+      "name": "other-room",
+      "user": "rep-2",
+      "kind": "staff"
     }
   ]
 }
